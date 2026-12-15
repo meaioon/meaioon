@@ -1,50 +1,73 @@
-# สวัสดีครับ 👋 ผม [ชื่อของคุณ]
+# Greetings! 👋 I'm Warat Nikomkaay (me_aioon)
 
-### [ตำแหน่งหรือสายงานที่สนใจ] | [เทคโนโลยีหลัก]
+## Biography :
 
-ผมสนใจพัฒนา [ประเภทงานหรือผลิตภัณฑ์ที่คุณชอบทำ] และกำลังเรียนรู้เรื่อง [ทักษะหรือเทคโนโลยีที่กำลังศึกษา]  
-เป้าหมายของผมคือสร้างซอฟต์แวร์ที่ [คุณค่าหรือเป้าหมายของงาน]
+- 🎂 27.06.2006
+- 📍 Based in Thailand 🇹🇭.
+- 🎷 Personal Saxophonist.
+- I'm interested in 📼 Tape Cassette, 💿 CD, 💽 Vinyl, 🎹 Music.
 
-<!-- แทนที่ข้อความใน [วงเล็บ] ด้วยข้อมูลของคุณ และลบส่วนที่ไม่ต้องการ -->
+### 🎓 Education :
 
-## เกี่ยวกับผม
+- ###### 2024 - Now : 
+    **Bachelor of Science in Digital Science and Technology**
+    ###### Faculty of Science at Sriracha
+    ###### Kasetsart University, Sriracha Campus
+---
+- ###### 2012 - 2024 : 
+    **Science-Mathematics Program (แผนการเรียนวิทย์-คณิต)**
+    ###### Primary - Secondary Level
+    ###### Saint Gabriel's College, Dusit Bangkok
 
-- 🔭 ตอนนี้กำลังทำ: [โปรเจกต์หรือสิ่งที่กำลังพัฒนา]
-- 🌱 กำลังเรียนรู้: [ภาษา เครื่องมือ หรือแนวคิด]
-- 🤝 สนใจร่วมงานด้าน: [ประเภทโปรเจกต์หรือหัวข้อ]
-- 💬 ถามผมได้เกี่ยวกับ: [หัวข้อที่ถนัด]
-- 📍 อยู่ที่: [จังหวัด/ประเทศ หรือเขตเวลา]
-- 📫 ติดต่อ: [อีเมลของคุณ](mailto:your.email@example.com)
+---
 
-## ทักษะและเครื่องมือ
+### 🏆 Awards & Honoring :
 
-**ภาษา:** C, Java, Python  
-**เฟรมเวิร์ก/ไลบรารี:** React  
-**ฐานข้อมูลและระบบ:** SQL Server, MongoDB  
-**เครื่องมือและแพลตฟอร์ม:** [Git], [Docker], [Cloud หรือเครื่องมืออื่น]
+- ###### 2026 : 
+    **ICDL Digital Challenge 2026**
+    ###### 2nd Runner-up at the Territorial Level in Thailand
+    ###### Kasetsart University, Sriracha Campus
+---
+- ###### 2019, 2020, 2022 & 2023 : 
+    **The Gentlemen of Saint Gabriel's College (สุภาพบุรุษเซนต์คาเบรียล)**
+    ###### Saint Gabriel's College, Dusit Bangkok
 
-## โปรเจกต์เด่น
+---
 
-### [ชื่อโปรเจกต์]
-คำอธิบายสั้น ๆ ว่าโปรเจกต์นี้แก้ปัญหาอะไร และคุณมีส่วนร่วมอย่างไร
+## 🛠️ Skills & Technologies : 
 
-- เทคโนโลยี: [เทคโนโลยีหลัก]
-- ลิงก์: [ดูโปรเจกต์](https://github.com/ชื่อผู้ใช้/ชื่อโปรเจกต์) · [ทดลองใช้งาน](https://example.com)
+### Programming Languages :
 
-### [ชื่อโปรเจกต์อีกหนึ่งรายการ]
-คำอธิบายสั้น ๆ เน้นผลลัพธ์หรือสิ่งที่น่าสนใจของโปรเจกต์
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-- เทคโนโลยี: [เทคโนโลยีหลัก]
-- ลิงก์: [ดูโปรเจกต์](https://github.com/ชื่อผู้ใช้/ชื่อโปรเจกต์)
+### Frameworks & Libraries :
 
-## สถิติ GitHub
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-<!-- เปลี่ยน YOUR_USERNAME เป็นชื่อผู้ใช้ GitHub ของคุณ -->
+### Databases
 
-![สถิติ GitHub](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_title=true&locale=th)
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-## ติดต่อและติดตาม
+### Development Tools :
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [ชื่อโปรไฟล์](https://www.linkedin.com/in/your-profile/)
-- เว็บไซต์/ผลงาน: [your-website.com](https://your-website.com)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 📫 Contact to Me :
+
+- ###### Social Media : [me_aioon's Social Media platform.](https://linktr.ee/me_aioon)
+- ###### GitHub: [@me_aioon](https://github.com/me_aioon)
+
+---
+
+
+### "Ask Not What Your Country Can Do For You, Ask What You Can Do For Your Country."
+
+###### — John F. Kennedy (35th President of the United States of America)
