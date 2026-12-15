@@ -11,14 +11,14 @@
 
 - ###### 2024 - Now : 
     **Bachelor of Science in Digital Science and Technology**
-    #### Faculty of Science at Sriracha
-    ##### Kasetsart University, Sriracha Campus
+    ### Faculty of Science at Sriracha
+    #### Kasetsart University, Sriracha Campus
     
 ---
 - ###### 2012 - 2024 : 
     **Science-Mathematics Program (แผนการเรียนวิทย์-คณิต)**
-    #### Primary - Secondary Level
-    ##### Saint Gabriel's College, Dusit Bangkok
+    ### Primary - Secondary Level
+    #### Saint Gabriel's College, Dusit Bangkok
 
 ---
 
@@ -26,12 +26,12 @@
 
 - ###### 2026 : 
     **ICDL Digital Challenge 2026**
-    #### 2nd Runner-up at the Territorial Level in Thailand
+    ### 2nd Runner-up at the Territorial Level in Thailand
 
 ---
 - ###### 2019, 2020, 2022 & 2023 : 
     **The Gentlemen of Saint Gabriel's College (สุภาพบุรุษเซนต์คาเบรียล)**
-    ##### Saint Gabriel's College, Dusit Bangkok
+    #### Saint Gabriel's College, Dusit Bangkok
 
 ---
 
