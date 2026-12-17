@@ -11,12 +11,12 @@
 
 - ###### 2024 - Now : 
     **Bachelor of Science in Digital Science and Technology**
-    ### Faculty of Science at Sriracha #### Kasetsart University, Sriracha Campus
+    ### Faculty of Science at Sriracha
+    #### Kasetsart University, Sriracha Campus
     
 ---
 - ###### 2012 - 2024 : 
     **Science-Mathematics Program (แผนการเรียนวิทย์-คณิต)**
-    ### Primary - Secondary Level
     #### Saint Gabriel's College, Dusit Bangkok
 
 ---
