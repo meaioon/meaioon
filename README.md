@@ -17,7 +17,7 @@
 ---
 - ###### 2012 - 2024 : 
     **Science-Mathematics Program (แผนการเรียนวิทย์-คณิต)**
-    #### Saint Gabriel's College, Dusit Bangkok
+    ### Saint Gabriel's College, Dusit Bangkok
 
 ---
 
@@ -25,12 +25,13 @@
 
 - ###### 2026 : 
     **ICDL Digital Challenge 2026**
-    ### 2nd Runner-up at the Territorial Level in Thailand
+    - ### 2nd Runner-up Tertiary Level in ICDL Thailand
+    - #### Grand Finalist Tertiary Level in ICDL Asia
 
 ---
 - ###### 2019, 2020, 2022 & 2023 : 
     **The Gentlemen of Saint Gabriel's College (สุภาพบุรุษเซนต์คาเบรียล)**
-    #### Saint Gabriel's College, Dusit Bangkok
+    - #### Saint Gabriel's College, Dusit Bangkok
 
 ---
 
@@ -40,7 +41,7 @@
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 ### Frameworks & Libraries :
